@@ -1,0 +1,27 @@
+.socials .btn { cursor: pointer; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease, background-color .25s ease, color .25s ease; }
+.socials .btn .icon { transition: transform .25s ease; }
+.socials .btn:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.socials .btn:active { transform: translateY(-1px) scale(.98); }
+
+@media (hover: hover) {
+  .socials .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0, 0, 0, .28); }
+  .socials .btn:hover .icon { transform: scale(1.14) rotate(-6deg); }
+}
+
+.form .btn.is-loading { opacity: .75; cursor: progress; }
+.form .btn.is-loading::after {
+  content: ""; display: inline-block; width: 1em; height: 1em; margin-left: .6em;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%;
+  vertical-align: -.15em; animation: ps-spin .7s linear infinite;
+}
+@keyframes ps-spin { to { transform: rotate(360deg); } }
+
+.form [aria-invalid="true"] { border-color: #ff6b6b; }
+.form-status[data-state="success"] { border-left: 3px solid #3ddc97; }
+.form-status[data-state="error"] { border-left: 3px solid #ff6b6b; }
+
+@media (prefers-reduced-motion: reduce) {
+  .socials .btn, .socials .btn .icon { transition: none; }
+  .socials .btn:hover, .socials .btn:active, .socials .btn:hover .icon { transform: none; }
+  .form .btn.is-loading::after { animation-duration: 2s; }
+}

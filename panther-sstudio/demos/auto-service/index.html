@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FORJA Garage — Service auto (Concept Demo)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23ff6a13'/><path d='M9 6h15l-2 5h-8l-1 4h7l-2 5h-7l-2 7H4z' fill='%2317191c'/></svg>">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"><span>Concept Demo · service fictiv</span><span class="hide-s">Luni – Vineri 08:00 – 18:00 · Sâmbătă 09:00 – 14:00</span><a href="../../index.html#portofoliu" target="_top">Înapoi la portofoliu</a></div>
+<header class="bar">
+  <a class="logo" href="#start">FORJA<span>GARAGE</span></a>
+  <button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Meniu"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Meniu principal"><a href="#servicii">Servicii</a><a href="#proces">Proces</a><a href="#preturi">Prețuri</a><a class="cta" href="#programare">Programare</a></nav>
+</header>
+<main>
+<section class="hero" id="start">
+  <div class="hero-text"><h1>Reparat <em>corect.</em><br>Explicat clar.</h1><p>Service auto în Cahul. Afli ce are mașina și cât costă înainte să începem.</p>
+    <div><a class="btn" href="#programare">Programează mașina</a><a class="btn alt" href="#preturi">Calculează costul</a></div></div>
+  <div class="hero-photo"><img src="https://images.unsplash.com/photo-1625047509248-ec889cbff17f?auto=format&fit=crop&w=1400&q=75" alt="Mecanic în uniformă gri verificând motorul"></div>
+</section>
+<div class="hazard" aria-hidden="true"></div>
+
+<section id="servicii" class="services"><h2>Ce reparăm</h2><div class="tiles"><article><img src="https://images.unsplash.com/photo-1771340012378-3c86cb649193?auto=format&fit=crop&w=800&q=75" alt="Mecanic inspectând motorul cu capota deschisă" loading="lazy"><div><h3>Diagnosticare</h3><p>Citirea erorilor, verificarea motorului și a sistemelor electronice.</p></div></article><article><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=75" alt="Completare cu ulei de motor" loading="lazy"><div><h3>Ulei și filtre</h3><p>Schimb de ulei, filtre și verificarea nivelurilor.</p></div></article><article><img src="https://images.unsplash.com/photo-1645445522156-9ac06bc7a767?auto=format&fit=crop&w=800&q=75" alt="Lucru la o roată în atelier" loading="lazy"><div><h3>Roți și frâne</h3><p>Plăcuțe, discuri, anvelope și echilibrare.</p></div></article><article><img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=75" alt="Mâini cu cheie metalică lucrând la motor" loading="lazy"><div><h3>Reparații motor</h3><p>Distribuție, garnituri și componente mecanice.</p></div></article></div></section>
+
+<section id="proces" class="process"><h2>Cum lucrăm</h2><ol><li><b>1</b><h3>Programare</h3><p>Ne spui ce se întâmplă cu mașina și alegi o zi.</p></li><li><b>2</b><h3>Diagnostic</h3><p>Verificăm și identificăm cauza.</p></li><li><b>3</b><h3>Deviz</h3><p>Primești costul estimat. Lucrăm doar după acordul tău.</p></li><li><b>4</b><h3>Reparație</h3><p>Executăm lucrarea și facem testul final.</p></li></ol></section>
+
+<section class="band"><img src="https://images.unsplash.com/photo-1767681092416-bccf9410bda4?auto=format&fit=crop&w=1800&q=75" alt="Mașini în reparație într-un atelier" loading="lazy"><p>Fără surprize<br>la final.</p></section>
+
+<section id="preturi" class="pricing">
+  <div><h2>Prețuri manoperă</h2><p>Bifează lucrările și vezi o estimare orientativă. Piesele se calculează separat.</p><p class="note">Tarife demonstrative.</p></div>
+  <div class="calc"><label class="row"><input type="checkbox" value="250" data-name="Diagnosticare computerizată"><span>Diagnosticare computerizată</span><b>250 MDL</b></label><label class="row"><input type="checkbox" value="200" data-name="Schimb ulei și filtre (manoperă)"><span>Schimb ulei și filtre (manoperă)</span><b>200 MDL</b></label><label class="row"><input type="checkbox" value="300" data-name="Schimb plăcuțe de frână, o axă"><span>Schimb plăcuțe de frână, o axă</span><b>300 MDL</b></label><label class="row"><input type="checkbox" value="200" data-name="Verificare suspensie"><span>Verificare suspensie</span><b>200 MDL</b></label><label class="row"><input type="checkbox" value="320" data-name="Schimb anvelope, 4 roți"><span>Schimb anvelope, 4 roți</span><b>320 MDL</b></label>
+    <div class="total"><span>Estimare</span><output id="total">0 MDL</output></div>
+    <a class="btn" id="use" href="#programare">Continuă spre programare</a></div>
+</section>
+
+<section id="programare" class="booking">
+  <h2>Cerere de programare</h2>
+  <form id="job" novalidate>
+    <ol class="progress" aria-hidden="true"><li class="on">Mașina</li><li>Problema</li><li>Contact</li></ol>
+    <fieldset><legend>Despre mașină</legend>
+      <label>Marca și modelul<input name="car" data-min="2" data-error="Scrie marca și modelul."></label>
+      <label>Anul fabricației<input name="year" inputmode="numeric" maxlength="4" data-error="Scrie un an valid."></label></fieldset>
+    <fieldset hidden><legend>Ce se întâmplă</legend>
+      <label class="wide">Descrie problema sau lucrarea<textarea name="issue" rows="4" data-min="8" data-error="Descrie pe scurt problema (minimum 8 caractere)."></textarea></label></fieldset>
+    <fieldset hidden><legend>Cum te contactăm</legend>
+      <label>Nume<input name="name" autocomplete="name" data-min="2" data-error="Scrie numele tău."></label>
+      <label>Telefon<input name="phone" type="tel" autocomplete="tel" data-error="Scrie un telefon valid."></label></fieldset>
+    <p class="msg" role="status"></p>
+    <div class="nav-btns"><button type="button" class="btn alt" id="back" hidden>Înapoi</button><button class="btn" id="next">Pasul următor</button></div>
+  </form>
+</section>
+</main>
+<footer><a class="logo" href="#start">FORJA<span>GARAGE</span></a><p>Adresă demonstrativă · Cahul</p></footer>
+<script src="script.js"></script>
+</body></html>

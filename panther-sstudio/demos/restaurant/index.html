@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Codru &amp; Sare — Restaurant (Concept Demo)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23163529'/><circle cx='16' cy='16' r='9' fill='%23c9a35b'/></svg>">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="rail">
+  <a class="mark" href="#top">Codru<i>&amp;</i>Sare</a>
+  <nav aria-label="Navigare"><a href="#meniu">Meniu</a><a href="#casa">Casa</a><a href="#vizita">Program</a><a href="#rezervare">Rezervare</a></nav>
+</header>
+<div class="page">
+<p class="concept">Concept Demo — restaurant fictiv. <a href="../../index.html#portofoliu" target="_top">Înapoi la portofoliu</a></p>
+<main>
+<section class="opening" id="top">
+  <img src="https://images.unsplash.com/photo-1663530761401-15eefb544889?auto=format&fit=crop&w=1800&q=75" alt="Bucătar turnând sos peste friptură">
+  <div><h1>Foc, sare <em>și pădure.</em></h1><p>Bucătărie de sezon în inima Cahulului.</p><a class="stamp" href="#rezervare">Rezervă<br>o masă</a></div>
+</section>
+
+<section class="statement"><p>Gătim puține lucruri, le gătim atent și le schimbăm atunci când se schimbă <em>anotimpul.</em></p></section>
+
+<section class="menu" id="meniu">
+  <h2>Meniul</h2>
+  <div class="cats" role="group" aria-label="Categorii de meniu"><button type="button" data-cat="start" aria-pressed="true">Gustări</button><button type="button" data-cat="main" aria-pressed="false">Feluri principale</button><button type="button" data-cat="sweet" aria-pressed="false">Deserturi</button><button type="button" data-cat="drink" aria-pressed="false">Băuturi</button></div>
+  <div class="course" data-panel="start"><figure><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=75" alt="Preparat servit pe farfurie albă" loading="lazy"></figure><dl><div><dt>Zacuscă de vinete coapte<b>85</b></dt><dd>Pâine cu maia, ulei de nucă</dd></div><div><dt>Brânză de oi cu miere<b>110</b></dt><dd>Nuci prăjite, pere</dd></div><div><dt>Păstrăv marinat<b>130</b></dt><dd>Castravete, mărar, smântână fină</dd></div></dl></div><div class="course" data-panel="main" hidden><figure><img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=900&q=75" alt="File de somon cu salsa și vin roșu" loading="lazy"></figure><dl><div><dt>File de pește la plită<b>240</b></dt><dd>Legume de sezon, sos de unt</dd></div><div><dt>Vită gătită lent<b>290</b></dt><dd>Piure de țelină, sos de vin</dd></div><div><dt>Risotto cu hribi<b>195</b></dt><dd>Brânză maturată, cimbru</dd></div></dl></div><div class="course" data-panel="sweet" hidden><figure><img src="https://images.unsplash.com/photo-1643879397174-4f10ac503566?auto=format&fit=crop&w=900&q=75" alt="Preparat luat cu lingura dintr-un bol" loading="lazy"></figure><dl><div><dt>Tartă cu vișine<b>95</b></dt><dd>Cremă de vanilie</dd></div><div><dt>Plăcintă cu mere<b>90</b></dt><dd>Înghețată de casă</dd></div></dl></div><div class="course" data-panel="drink" hidden><figure><img src="https://images.unsplash.com/photo-1694021408920-922ff450c525?auto=format&fit=crop&w=900&q=75" alt="Pahar de vin pe masă" loading="lazy"></figure><dl><div><dt>Vin roșu, pahar<b>80</b></dt><dd>Selecție de la crame locale</dd></div><div><dt>Vin alb, pahar<b>75</b></dt><dd>Sec, servit rece</dd></div><div><dt>Limonadă de soc<b>55</b></dt><dd>Preparată în casă</dd></div></dl></div>
+  <p class="fine">Meniu și prețuri demonstrative, în MDL.</p>
+</section>
+
+<section class="house" id="casa">
+  <figure class="a"><img src="https://images.unsplash.com/photo-1775513153018-0c7ac7899751?auto=format&fit=crop&w=900&q=75" alt="Bucătar aranjând un preparat cu penseta" loading="lazy"><figcaption>În bucătărie</figcaption></figure>
+  <div class="copy"><h2>Casa noastră</h2><p>Lemn, lumină caldă și o bucătărie la vedere. Un loc pentru cine lungi și povești fără grabă.</p></div>
+  <figure class="b"><img src="https://images.unsplash.com/photo-1774989423979-6a7bf5add3f0?auto=format&fit=crop&w=900&q=75" alt="Sala restaurantului cu lumină caldă" loading="lazy"><figcaption>Sala mare</figcaption></figure>
+  <figure class="c"><img src="https://images.unsplash.com/photo-1775498053538-ec293e32b963?auto=format&fit=crop&w=700&q=75" alt="Preparat din fructe de mare decorat cu verdeață" loading="lazy"><figcaption>Din meniul de seară</figcaption></figure>
+</section>
+
+<section class="visit" id="vizita">
+  <div><h2>Program</h2><p class="state" id="state"></p>
+    <table><tbody>
+      <tr data-days="1 2 3 4"><th>Luni – Joi</th><td>11:00 – 22:00</td></tr>
+      <tr data-days="5 6"><th>Vineri – Sâmbătă</th><td>11:00 – 24:00</td></tr>
+      <tr data-days="0"><th>Duminică</th><td>12:00 – 22:00</td></tr>
+    </tbody></table></div>
+  <div><h2>Unde suntem</h2>
+    <svg class="map" viewBox="0 0 400 240" role="img" aria-label="Hartă schematică demonstrativă"><path d="M-10 60L410 110M-10 190L410 160M90 -10L140 250M280 -10L250 250" stroke="#163529" stroke-width="14" opacity=".18" fill="none"/><circle cx="196" cy="128" r="26" fill="#c9a35b" opacity=".35"/><circle cx="196" cy="128" r="10" fill="#163529"/><text x="214" y="120" font-size="15" fill="#163529">Codru &amp; Sare</text></svg>
+    <p>Adresă demonstrativă, Cahul. Harta este schematică.</p></div>
+</section>
+
+<section class="reserve" id="rezervare">
+  <h2>Ne vedem la <em>masă?</em></h2>
+  <form id="res" novalidate>
+    <div class="guests"><span>Persoane</span><button type="button" data-step="-1" aria-label="Mai puține persoane">−</button><output name="guests">2</output><button type="button" data-step="1" aria-label="Mai multe persoane">+</button></div>
+    <label><span>Data</span><input type="date" name="date"></label>
+    <label><span>Ora</span><input type="time" name="time" step="900"></label>
+    <label><span>Nume</span><input name="name" autocomplete="name"></label>
+    <label><span>Telefon</span><input type="tel" name="phone" autocomplete="tel"></label>
+    <button class="go" type="submit">Verifică rezervarea</button>
+    <p class="msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>Codru <i>&amp;</i> Sare</footer>
+</div>
+<script src="script.js"></script>
+</body></html>
