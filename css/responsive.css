@@ -1,0 +1,64 @@
+/* Ecrane mari */
+@media (min-width: 1600px) {
+  .container { width: min(1360px, 100% - 96px); }
+  body { font-size: 17px; }
+}
+
+/* Tabletă landscape */
+@media (max-width: 1100px) {
+  .hero-inner { gap: 24px; }
+  .services { gap: 14px; }
+  .service { padding: 28px 22px; }
+}
+
+/* Tabletă și mobil: meniu hamburger */
+@media (max-width: 900px) {
+  :root { --header-h: 68px; }
+  .lang { margin-left: auto; }
+  .burger { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 7px; width: 44px; height: 44px; margin-right: -8px; background: none; border: 0; cursor: pointer; }
+  .burger span { width: 24px; height: 1.5px; background: var(--white); transition: transform .3s var(--ease); }
+  .burger[aria-expanded="true"] span:first-child { transform: translateY(4.25px) rotate(45deg); }
+  .burger[aria-expanded="true"] span:last-child { transform: translateY(-4.25px) rotate(-45deg); }
+
+  .nav { position: fixed; top: var(--header-h); left: 0; right: 0; height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); margin: 0; padding: 20px 24px; overflow-y: auto; background: var(--bg); visibility: hidden; opacity: 0; transition: opacity .3s, visibility .3s; }
+  .nav ul { flex-direction: column; gap: 0; }
+  .nav a { font: 500 1.6rem var(--head); padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .nav a::after { display: none; }
+  .menu-open .nav { visibility: visible; opacity: 1; }
+  .menu-open { overflow: hidden; }
+  .menu-open .header { background: var(--bg); }
+  /* fără backdrop-filter cât timp meniul e deschis: ar muta reperul elementului fixed */
+  .menu-open .header::before { display: none; }
+  /* fără JavaScript, linkurile rămân accesibile */
+  html:not(.js) .header { position: absolute; }
+  html:not(.js) .burger { display: none; }
+
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
+  .hero-visual { order: -1; justify-self: center; max-width: 280px; }
+  .location, .hero .actions { justify-content: center; }
+  .lead { margin-inline: auto; }
+
+  .services { grid-template-columns: 1fr; }
+  .service-icon { margin-bottom: 24px; }
+  .contact { grid-template-columns: 1fr; gap: 40px; }
+  .socials { flex-direction: row; flex-wrap: wrap; max-width: none; }
+}
+
+/* Mobil */
+@media (max-width: 700px) {
+  .works, .prices, .fields { grid-template-columns: minmax(0, 1fr); }
+  .section-head { margin-bottom: 36px; }
+}
+
+@media (max-width: 480px) {
+  .container { width: calc(100% - 32px); }
+  .hero { padding-top: calc(var(--header-h) + 16px); }
+  .hero-visual { max-width: 210px; }
+  .wordmark { font-size: .68rem; letter-spacing: .3em; margin-top: 10px; }
+  .lead { font-size: 1rem; margin-block: 18px 26px; }
+  .hero .actions .btn, .socials .btn, .form-status .btn { width: 100%; }
+  .socials { flex-direction: column; }
+  .form, .price { padding: 24px 20px; }
+  .work-body { padding: 22px 20px; }
+  .brand { font-size: 1.05rem; }
+}
