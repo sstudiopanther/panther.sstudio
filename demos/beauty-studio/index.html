@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Ivoire — Salon de frumusețe (Concept Demo)</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%23b89b72'/><text x='16' y='23' font-family='serif' font-size='21' text-anchor='middle' fill='%23fbf7f0'>I</text></svg>">
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="concept">Concept Demo · salon fictiv · <a href="../../index.html#portofoliu" target="_top">înapoi la portofoliu</a></p>
+<header class="top">
+  <nav class="side left" aria-label="Secțiuni"><a href="#servicii">Servicii</a><a href="#galerie">Galerie</a></nav>
+  <a class="logo" href="#acasa">Ivoire<small>maison de beauté</small></a>
+  <nav class="side right" aria-label="Programări"><a href="#preturi">Prețuri</a><a href="#programare">Programare</a></nav>
+  <button class="menu-btn" aria-expanded="false" aria-controls="overlay">Meniu</button>
+</header>
+<nav class="overlay" id="overlay" aria-label="Meniu mobil"><a href="#servicii">Servicii</a><a href="#preturi">Prețuri</a><a href="#galerie">Galerie</a><a href="#programare">Programare</a></nav>
+
+<main>
+<section class="hero" id="acasa">
+  <h1><span>Frumusețea</span><span><em>în liniște</em></span></h1>
+  <figure class="arch"><img src="https://images.unsplash.com/photo-1544717304-a2db4a7b16ee?auto=format&fit=crop&w=1100&q=75" alt="Femeie relaxată, cu prosop alb"></figure>
+  <div class="hero-note"><p>Păr, ten și unghii, într-un spațiu cald în care timpul încetinește.</p><a class="pill" href="#programare">Rezervă o vizită</a></div>
+</section>
+
+<section class="services" id="servicii">
+  <h2 class="fade">Ritualurile noastre</h2>
+  <div class="trio">
+    <article class="fade"><img src="https://images.unsplash.com/photo-1695527081848-1e46c06e6458?auto=format&fit=crop&w=700&q=75" alt="Coafare în salon" loading="lazy"><h3>Coafură</h3><p>Tuns, culoare și coafuri gândite pentru chipul tău.</p></article>
+    <article class="fade"><img src="https://images.unsplash.com/photo-1761718209793-cb6d348831e0?auto=format&fit=crop&w=700&q=75" alt="Tratament facial aplicat cu pensula" loading="lazy"><h3>Îngrijirea tenului</h3><p>Curățare, hidratare și masaj facial.</p></article>
+    <article class="fade"><img src="https://images.unsplash.com/photo-1782159981479-5e90597f284a?auto=format&fit=crop&w=700&q=75" alt="Tratament spa pentru față" loading="lazy"><h3>Relaxare</h3><p>Ritualuri lungi pentru zilele în care ai nevoie de o pauză.</p></article>
+  </div>
+</section>
+
+<section class="prices" id="preturi">
+  <div class="prices-head fade"><h2>Prețuri</h2><div class="tabs" role="tablist" aria-label="Categorii"><button role="tab" id="tab-par" aria-controls="panel-par" aria-selected="true" tabindex="0">Păr</button><button role="tab" id="tab-ten" aria-controls="panel-ten" aria-selected="false" tabindex="-1">Ten</button><button role="tab" id="tab-unghii" aria-controls="panel-unghii" aria-selected="false" tabindex="-1">Unghii</button></div><p class="small">Prețuri demonstrative.</p></div>
+  <div class="panels"><ul role="tabpanel" id="panel-par" aria-labelledby="tab-par"><li><div><h3>Tuns și coafat</h3><p>Consultație, spălare, tuns și aranjare</p></div><span>350 MDL</span></li><li><div><h3>Vopsire într-o nuanță</h3><p>Culoare uniformă, cu tratament de finisare</p></div><span>700 MDL</span></li><li><div><h3>Balayage</h3><p>Tranziții naturale, lucrate manual</p></div><span>1400 MDL</span></li><li><div><h3>Coafură de eveniment</h3><p>Pentru nuntă, banchet sau ședință foto</p></div><span>600 MDL</span></li></ul><ul role="tabpanel" id="panel-ten" aria-labelledby="tab-ten" hidden><li><div><h3>Curățare facială</h3><p>Curățare delicată și mască</p></div><span>500 MDL</span></li><li><div><h3>Hidratare intensivă</h3><p>Ser, masaj facial și protecție</p></div><span>650 MDL</span></li><li><div><h3>Ritual Ivoire</h3><p>Tratamentul nostru complet, 90 de minute</p></div><span>900 MDL</span></li></ul><ul role="tabpanel" id="panel-unghii" aria-labelledby="tab-unghii" hidden><li><div><h3>Manichiură clasică</h3><p>Formă, cuticule și lac</p></div><span>200 MDL</span></li><li><div><h3>Manichiură semipermanentă</h3><p>Rezistență de până la câteva săptămâni</p></div><span>300 MDL</span></li><li><div><h3>Pedichiură spa</h3><p>Baie, exfoliere și masaj</p></div><span>400 MDL</span></li></ul></div>
+</section>
+
+<section class="gallery" id="galerie"><h2 class="fade">Atmosfera</h2><div class="mosaic"><button class="shot" data-full="https://images.unsplash.com/photo-1695527081827-fdbc4e77be9b?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Colțul de spălare, cu scaun și plantă"><img src="https://images.unsplash.com/photo-1695527081827-fdbc4e77be9b?auto=format&fit=crop&w=700&q=75" alt="Colțul de spălare, cu scaun și plantă" loading="lazy"></button><button class="shot" data-full="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Mască facială în timpul unui tratament"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=75" alt="Mască facială în timpul unui tratament" loading="lazy"></button><button class="shot" data-full="https://images.unsplash.com/photo-1676536162793-faa565d976d4?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Detaliu decorativ: vas alb și plantă"><img src="https://images.unsplash.com/photo-1676536162793-faa565d976d4?auto=format&fit=crop&w=700&q=75" alt="Detaliu decorativ: vas alb și plantă" loading="lazy"></button><button class="shot" data-full="https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Posturi de coafură cu oglinzi"><img src="https://images.unsplash.com/photo-1637777277435-3c44f82fd0c9?auto=format&fit=crop&w=700&q=75" alt="Posturi de coafură cu oglinzi" loading="lazy"></button><button class="shot" data-full="https://images.unsplash.com/photo-1643684391140-c5056cfd3436?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Masaj facial"><img src="https://images.unsplash.com/photo-1643684391140-c5056cfd3436?auto=format&fit=crop&w=700&q=75" alt="Masaj facial" loading="lazy"></button><button class="shot" data-full="https://images.unsplash.com/photo-1792792747504-35e67572f529?auto=format&fit=crop&w=1600&q=75" aria-label="Mărește: Zona de așteptare din salon"><img src="https://images.unsplash.com/photo-1792792747504-35e67572f529?auto=format&fit=crop&w=700&q=75" alt="Zona de așteptare din salon" loading="lazy"></button></div></section>
+
+<section class="booking" id="programare">
+  <div class="fade"><h2>Programare</h2><p>Alege serviciul, ziua și ora preferată.</p><p class="hours">Luni – Sâmbătă · 09:00 – 19:00<br>Duminică · închis</p></div>
+  <form id="book" novalidate class="fade">
+    <label>Serviciu<select name="service" required><option value="">Alege…</option><option>Coafură</option><option>Îngrijirea tenului</option><option>Unghii</option></select></label>
+    <label>Data<input type="date" name="date" required></label>
+    <fieldset><legend>Ora</legend><div class="slots"><label><input type="radio" name="time" value="09:30"><span>09:30</span></label><label><input type="radio" name="time" value="11:00"><span>11:00</span></label><label><input type="radio" name="time" value="13:30"><span>13:30</span></label><label><input type="radio" name="time" value="15:00"><span>15:00</span></label><label><input type="radio" name="time" value="17:30"><span>17:30</span></label></div></fieldset>
+    <label>Numele tău<input name="name" autocomplete="name"></label>
+    <label>Telefon<input type="tel" name="phone" autocomplete="tel"></label>
+    <button class="pill" type="submit">Cere programarea</button>
+    <p class="msg" role="status"></p>
+  </form>
+</section>
+</main>
+<footer><span class="logo">Ivoire</span><p>Adresă demonstrativă · Cahul</p></footer>
+<dialog id="lightbox"><button aria-label="Închide">×</button><img alt=""></dialog>
+<script src="script.js"></script>
+</body></html>
